@@ -1,0 +1,11 @@
+{
+  "name": "microgrid-seeder",
+  "version": "1.0.0",
+  "main": "seed.js",
+  "dependencies": {
+    "firebase-admin": "^11.11.1"
+  },
+  "scripts": {
+    "seed": "node seed.js"
+  }
+}

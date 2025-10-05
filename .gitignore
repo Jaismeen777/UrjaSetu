@@ -1,0 +1,41 @@
+# Node modules
+node_modules/
+mobile-app/node_modules/
+seeder/node_modules/
+functions/node_modules/
+
+# Expo / React Native cache & build files
+.expo/
+.expo-shared/
+android/
+ios/
+build/
+dist/
+coverage/
+
+# System files
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment & credentials
+.env
+*.env.local
+firebaseConfig.js
+microgrid-serviceAccount.json
+
+# VSCode settings
+.vscode/
+.history/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Optional: Ignore lock files if you don’t want them versioned
+# package-lock.json
+# yarn.lock
